@@ -447,7 +447,7 @@
             {
               "date": "2026.10",
               "title": "G-1 STARTUP GRAND PRIX の書類選考を通過",
-              "sub": "StuVationで応募。11月22日の東京予選に登壇予定",
+              "sub": "StuVationで応募し、東京予選へ進出",
               "badge": "書類選考通過"
             },
             {
@@ -462,6 +462,42 @@
               "sub": "LinkedInの投稿づくりを助けるアプリ。イベント会場では45人がその場で投稿",
               "photo": "assets/photos/story-tsukuttaroka.webp",
               "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7519114324808916992"
+            }
+          ]
+        },
+        {
+          "title": "プロとして、走り出す。",
+          "span": "2026.10 –",
+          "entries": [
+            {
+              "date": "2026.10",
+              "title": "株式会社CoPalette（Craft Stadium）に参画",
+              "sub": "業務委託として、ハッカソン専用プラットフォーム「Craft Stadium」の事業開発・営業、DevRel、イベント集客を担当",
+              "link": "https://www.linkedin.com/feed/update/urn:li:share:7529195720541712384"
+            },
+            {
+              "date": "2026.10",
+              "title": "LinkedIn Student Career Week 2026 Autumn で登壇",
+              "sub": "米Microsoft・牛尾剛さんのセッションでファシリテーターを担当。10/31の東京オフライン開催にも参加",
+              "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7521397857552285697"
+            },
+            {
+              "date": "2026.11",
+              "title": "サンスターグループで、学生代表としてプレゼン",
+              "sub": "LinkedIn活用ワークショップで、学生がどうLinkedInを使っているかを共有"
+            },
+            {
+              "date": "2026.11",
+              "title": "G-1 STARTUP GRAND PRIX 日本予選で審査員賞",
+              "sub": "StuVationをピッチ。台湾決勝の日本代表には、あと一歩届かなかった",
+              "badge": "審査員賞",
+              "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531121534296543232"
+            },
+            {
+              "date": "2026.11",
+              "title": "Microsoft AI Co-Innovation Lab KOBE で登壇",
+              "sub": "学生向けイベントで「LinkedInで広げる、これからのキャリアとつながり」を講演",
+              "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532278155240275969"
             }
           ]
         }
@@ -987,7 +1023,7 @@
             {
               "date": "2026.10",
               "title": "Passed the document screening for the G-1 Startup Grand Prix",
-              "sub": "Applied with StuVation — pitching at the Tokyo qualifier on Nov 22",
+              "sub": "Applied with StuVation and advanced to the Tokyo qualifier",
               "badge": "Screening passed"
             },
             {
@@ -1002,6 +1038,42 @@
               "sub": "An app that helps anyone write LinkedIn posts — 45 people posted from the venue at an event",
               "photo": "assets/photos/story-tsukuttaroka.webp",
               "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7519114324808916992"
+            }
+          ]
+        },
+        {
+          "title": "Stepping up as a pro.",
+          "span": "2026.10 –",
+          "entries": [
+            {
+              "date": "2026.10",
+              "title": "Joined CoPalette (Craft Stadium) as a contractor",
+              "sub": "Business development & sales, DevRel and event marketing for the hackathon platform Craft Stadium",
+              "link": "https://www.linkedin.com/feed/update/urn:li:share:7529195720541712384"
+            },
+            {
+              "date": "2026.10",
+              "title": "Facilitated a session at LinkedIn Student Career Week 2026 Autumn",
+              "sub": "Facilitator for Microsoft HQ engineer Tsuyoshi Ushio's session — also joined the Tokyo offline day on Oct 31",
+              "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7521397857552285697"
+            },
+            {
+              "date": "2026.11",
+              "title": "Presented at Sunstar Group as a student representative",
+              "sub": "Shared how students actually use LinkedIn at their LinkedIn workshop"
+            },
+            {
+              "date": "2026.11",
+              "title": "Won the Judges' Award at the G-1 STARTUP GRAND PRIX Japan qualifier",
+              "sub": "Pitched StuVation in Tokyo — just short of a spot in the Taiwan final",
+              "badge": "Judges' Award",
+              "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7531121534296543232"
+            },
+            {
+              "date": "2026.11",
+              "title": "Spoke at Microsoft AI Co-Innovation Lab KOBE",
+              "sub": "Talked to students about expanding careers and connections with LinkedIn",
+              "link": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7532278155240275969"
             }
           ]
         }
