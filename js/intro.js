@@ -27,9 +27,9 @@ function revealHero(gsap, delay = 0) {
   if (!gsap) return;
   const chars = splitName();
   gsap.set('.namecard__name', { opacity: 1 });
-  gsap.fromTo(chars, { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: 0.5, ease: 'power3.out', stagger: 0.045, delay });
+  gsap.fromTo(chars, { y: 22, opacity: 0 }, { y: 0, opacity: 1, duration: 0.42, ease: 'power3.out', stagger: 0.034, delay });
   gsap.fromTo(['.namecard__hello', '.namecard__kana', '.namecard__aff', '.hero-acts'], { opacity: 0, y: 8 },
-    { opacity: 1, y: 0, duration: 0.5, ease: 'power2.out', stagger: 0.06, delay: delay + 0.15, clearProps: 'transform' });
+    { opacity: 1, y: 0, duration: 0.42, ease: 'power2.out', stagger: 0.045, delay: delay + 0.1, clearProps: 'transform' });
 }
 
 function seenRecently() {
@@ -144,7 +144,7 @@ export async function runIntro({ contactsReady }) {
   if (hero) gsap.set(hero, { scale: 0.92, y: 20, transformOrigin: '50% 26%' });
   gsap.set(['main .namecard__name', 'main .namecard__hello', 'main .namecard__kana', 'main .namecard__aff', 'main .hero-acts'], { opacity: 0 });
 
-  const S = full ? 1 : 0.55;
+  const S = full ? 0.6 : 0.45;
   const tl = gsap.timeline({ defaults: { overwrite: 'auto' } });
 
   // flapping + banking sway + bob for the whole approach (killed at the exit)
@@ -186,7 +186,7 @@ export async function runIntro({ contactsReady }) {
   let landingTargets = [];
   const landAt = exitAt + 0.8 * S;
   tl.add(() => land(), landAt);
-  tl.add(() => finish(false), landAt + (full ? 1.15 : 0.6));
+  tl.add(() => finish(false), landAt + (full ? 0.7 : 0.45));
 
   if (full) {
     contactsReady.then(() => {
