@@ -647,8 +647,12 @@
           "desc": "声で文字入力できる Windows / Mac アプリ。喋るだけで、カーソルの場所に文章が入ります",
           "links": [
             {
-              "label": "ダウンロードはこちら",
-              "url": "https://3twowings28113-cpu.github.io/koe-type-downloads/"
+              "label": "Windows版ダウンロード",
+              "url": "https://github.com/3twowings28113-cpu/koe-type-downloads/releases/latest/download/koe-type-windows.zip"
+            },
+            {
+              "label": "Mac版ダウンロード",
+              "url": "https://github.com/3twowings28113-cpu/koe-type-downloads/releases/latest/download/koe-type-mac-lite.zip"
             }
           ],
           "icon": "assets/works/koe-type.png"
@@ -1223,8 +1227,12 @@
           "desc": "A Windows / Mac app for typing by voice — just speak, and the text lands at your cursor",
           "links": [
             {
-              "label": "Download koe-type",
-              "url": "https://3twowings28113-cpu.github.io/koe-type-downloads/"
+              "label": "Download for Windows",
+              "url": "https://github.com/3twowings28113-cpu/koe-type-downloads/releases/latest/download/koe-type-windows.zip"
+            },
+            {
+              "label": "Download for Mac",
+              "url": "https://github.com/3twowings28113-cpu/koe-type-downloads/releases/latest/download/koe-type-mac-lite.zip"
             }
           ],
           "icon": "assets/works/koe-type.png"
