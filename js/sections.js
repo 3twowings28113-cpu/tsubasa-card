@@ -207,6 +207,22 @@ function startExpoSlider(host, count) {
 }
 
 /* ---------- affiliations ---------- */
+function renderCraft() {
+  const host = document.querySelector('[data-craft]');
+  if (!host) return;
+  const data = getContent().craftPromo;
+  if (!data) return;
+  const t = data[getLang()] || data.ja;
+  host.querySelector('[data-craft-badge]').textContent = t.badge || '';
+  host.querySelector('[data-craft-company]').textContent = t.company || '';
+  host.querySelector('[data-craft-catch]').textContent = t.catch || '';
+  host.querySelector('[data-craft-desc]').textContent = t.desc || '';
+  host.querySelector('[data-craft-events]').replaceChildren(...(t.events || []).map((e) => el('li', { text: e })));
+  const cta = host.querySelector('[data-craft-cta]');
+  cta.textContent = (t.cta || '') + ' ↗';
+  cta.href = data.url || '#';
+}
+
 function renderOrgs() {
   const host = document.querySelector('[data-orgs]');
   if (!host) return;
@@ -249,7 +265,7 @@ function renderWorks() {
 
 export function initSections() {
   audience = readAudience();
-  const renderAll = () => { renderStats(); renderExpo(); renderOrgs(); renderAudience(); renderPhilosophy(); renderStory(); renderWorks(); renderCardRequest();  };
+  const renderAll = () => { renderStats(); renderExpo(); renderCraft(); renderOrgs(); renderAudience(); renderPhilosophy(); renderStory(); renderWorks(); renderCardRequest();  };
   onLang(renderAll);
 }
 
