@@ -1426,28 +1426,28 @@
   "craftPromo": {
     "url": "https://www.craftstadium.com/",
     "ja": {
-      "badge": "2026.10〜 業務委託で参画中",
-      "company": "株式会社CoPalette",
-      "catch": "学生と企業が本気でぶつかる、ものづくりのスタジアム",
-      "desc": "ハッカソン専用プラットフォーム「Craft Stadium」の運営チームで、事業開発・営業とDevRel（海外メーカー向けの技術発信支援）、イベント集客を担当。東京・関西で大型ハッカソンを仕掛けています",
+      "badge": "ハッカソン専用プラットフォーム",
+      "company": "運営：株式会社CoPalette",
+      "catch": "日本のハッカソンが、ここに集まる",
+      "desc": "Craft Stadiumは、ハッカソンを探して応募し、チームを組んで参加するまでを一つにまとめた専用プラットフォーム。企業や自治体が主催する大会が並び、賞金100万円規模のトーナメントから、初心者向けの大会まで。「つくりたい」人の本気の挑戦が集まっています",
       "events": [
-        "Wild Hackathon Tokyo 2026",
-        "関西ビギナーズハッカソン",
-        "DDASH HACK 2026"
+        "賞金100万円規模の大会も",
+        "初心者向けの大会あり",
+        "企業・自治体が主催"
       ],
-      "cta": "Craft Stadium を見てみる"
+      "cta": "Craft Stadium 公式サイトへ"
     },
     "en": {
-      "badge": "Contractor since Oct 2026",
-      "company": "CoPalette Inc.",
-      "catch": "A stadium where students and companies collide over making things",
-      "desc": "I work with the team behind the hackathon platform Craft Stadium — business development & sales, DevRel (tech outreach support for global makers), and event marketing, launching large hackathons in Tokyo and Kansai",
+      "badge": "The hackathon platform",
+      "company": "Operated by CoPalette Inc.",
+      "catch": "Where Japan's hackathons gather",
+      "desc": "Craft Stadium is a platform built for hackathons: find an event, apply, form a team and compete — all in one place. The events are hosted by companies and local governments, from a ¥1,000,000-prize tournament to beginner-friendly first hackathons",
       "events": [
-        "Wild Hackathon Tokyo 2026",
-        "Kansai Beginners Hackathon",
-        "DDASH HACK 2026"
+        "Prizes up to ¥1,000,000",
+        "Beginner-friendly events",
+        "Hosted by companies & cities"
       ],
-      "cta": "Visit Craft Stadium"
+      "cta": "Visit the official Craft Stadium site"
     }
   }
 }
