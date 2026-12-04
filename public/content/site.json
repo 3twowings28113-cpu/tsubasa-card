@@ -1343,23 +1343,6 @@
         }
       },
       {
-        "id": "craft",
-        "url": "https://www.craftstadium.com/",
-        "logo": "assets/orgs/craft-stadium.webp",
-        "mono": "CS",
-        "since": "2026.10",
-        "ja": {
-          "name": "Craft Stadium",
-          "role": "メンバー",
-          "desc": "学生と企業が集うハッカソンのプラットフォーム。ハッカソンや開発イベントの運営に携わっています"
-        },
-        "en": {
-          "name": "Craft Stadium",
-          "role": "Member",
-          "desc": "A hackathon platform bringing students and companies together. I help run hackathons and development events"
-        }
-      },
-      {
         "id": "muse",
         "url": "https://muse.ai/",
         "logo": "assets/orgs/muse.svg",
@@ -1439,5 +1422,32 @@
         }
       }
     ]
+  },
+  "craftPromo": {
+    "url": "https://www.craftstadium.com/",
+    "ja": {
+      "badge": "2026.10〜 業務委託で参画中",
+      "company": "株式会社CoPalette",
+      "catch": "学生と企業が本気でぶつかる、ものづくりのスタジアム",
+      "desc": "ハッカソン専用プラットフォーム「Craft Stadium」の運営チームで、事業開発・営業とDevRel（海外メーカー向けの技術発信支援）、イベント集客を担当。東京・関西で大型ハッカソンを仕掛けています",
+      "events": [
+        "Wild Hackathon Tokyo 2026",
+        "関西ビギナーズハッカソン",
+        "DDASH HACK 2026"
+      ],
+      "cta": "Craft Stadium を見てみる"
+    },
+    "en": {
+      "badge": "Contractor since Oct 2026",
+      "company": "CoPalette Inc.",
+      "catch": "A stadium where students and companies collide over making things",
+      "desc": "I work with the team behind the hackathon platform Craft Stadium — business development & sales, DevRel (tech outreach support for global makers), and event marketing, launching large hackathons in Tokyo and Kansai",
+      "events": [
+        "Wild Hackathon Tokyo 2026",
+        "Kansai Beginners Hackathon",
+        "DDASH HACK 2026"
+      ],
+      "cta": "Visit Craft Stadium"
+    }
   }
 }

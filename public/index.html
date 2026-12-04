@@ -18,12 +18,12 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&family=Noto+Sans+JP:wght@400;500;700&family=Caveat:wght@700&family=Shippori+Mincho+B1:wght@600;700;800&display=swap">
 <link rel="preload" as="image" href="assets/photos/hero-wings.webp">
-<link rel="stylesheet" href="css/main.css?v=20261203a">
+<link rel="stylesheet" href="css/main.css?v=20261204a">
 <script src="js/boot.js"></script>
 <script src="vendor/gsap.min.js" defer></script>
 <script src="vendor/ScrollTrigger.min.js" defer></script>
 <script src="vendor/Flip.min.js" defer></script>
-<script type="module" src="js/main.js?v=20261203a"></script>
+<script type="module" src="js/main.js?v=20261204a"></script>
 </head>
 <body>
 <a class="skip-link" href="#contact">連絡先へ移動</a>
@@ -99,6 +99,22 @@
   <section class="orgs" aria-labelledby="orgs-title">
     <h2 class="h2" id="orgs-title" data-t="affiliations.title">所属しているところ</h2>
     <ul class="orgs__list" data-orgs></ul>
+    <article class="craft-promo" data-craft aria-label="Craft Stadium">
+      <div class="craft-promo__head">
+        <img class="craft-promo__logo" src="assets/orgs/craft-stadium.webp" alt="" width="180" height="180" loading="lazy">
+        <div class="craft-promo__id">
+          <p class="craft-promo__badge" data-craft-badge></p>
+          <h3 class="craft-promo__name">Craft Stadium</h3>
+          <p class="craft-promo__company" data-craft-company></p>
+        </div>
+      </div>
+      <div class="craft-promo__body">
+        <p class="craft-promo__catch" data-craft-catch></p>
+        <p class="craft-promo__desc" data-craft-desc></p>
+        <ul class="craft-promo__events" data-craft-events></ul>
+        <a class="craft-promo__cta" data-craft-cta target="_blank" rel="noopener"></a>
+      </div>
+    </article>
   </section>
 
   <section class="audience" aria-labelledby="audience-title">
