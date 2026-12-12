@@ -1,15 +1,15 @@
 import { loadContent, initialLang, setLang, getLang, t, onLang } from './i18n.js';
-import { api, visitorId, via } from './api.js?v=20261204a';
-import { whenContacts, initDock } from './contact.js?v=20261204a';
-import { initSections } from './sections.js?v=20261204a';
-import { initMotion } from './motion.js?v=20261204a';
-import { initWingWall } from './wingwall.js?v=20261204a';
-import { initAsk } from './ask.js?v=20261204a';
-import { runIntro } from './intro.js?v=20261204a';
-import { initFun } from './fun.js?v=20261204a';
-import { initInstall } from './install.js?v=20261204a';
-import { initRotator } from './rotator.js?v=20261204a';
-import { prepareAudience, initGateUi } from './gate.js?v=20261204a';
+import { api, visitorId, via } from './api.js?v=20261212a';
+import { whenContacts, initDock } from './contact.js?v=20261212a';
+import { initSections } from './sections.js?v=20261212a';
+import { initMotion } from './motion.js?v=20261212a';
+import { initWingWall } from './wingwall.js?v=20261212a';
+import { initAsk } from './ask.js?v=20261212a';
+import { runIntro } from './intro.js?v=20261212a';
+import { initFun } from './fun.js?v=20261212a';
+import { initInstall } from './install.js?v=20261212a';
+import { initRotator } from './rotator.js?v=20261212a';
+import { prepareAudience, initGateUi } from './gate.js?v=20261212a';
 
 async function guestNumber() {
   const r = await api('/api/visit', { method: 'POST', body: { visitorId: visitorId(), via: via(), lang: getLang() } });
