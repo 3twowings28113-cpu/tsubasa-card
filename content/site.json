@@ -1424,30 +1424,32 @@
     ]
   },
   "craftPromo": {
-    "url": "https://www.craftstadium.com/",
+    "url": "https://www.organize.craftstadium.com/",
     "ja": {
-      "badge": "ハッカソン専用プラットフォーム",
+      "badge": "ハッカソン × DevRel のサービス",
       "company": "運営：株式会社CoPalette",
-      "catch": "日本のハッカソンが、ここに集まる",
-      "desc": "Craft Stadiumは、ハッカソンを探して応募し、チームを組んで参加するまでを一つにまとめた専用プラットフォーム。企業や自治体が主催する大会が並び、賞金100万円規模のトーナメントから、初心者向けの大会まで。「つくりたい」人の本気の挑戦が集まっています",
+      "catch": "本気のものづくりを、最高の舞台から",
+      "desc": "Craft Stadiumは、ハッカソンのプラットフォームから主催・運営支援、DevRelまでを手がけるサービス。参加者は大会を探して応募し、チームを組んで参加できます。企業・自治体・大学は、企画・集客から当日の運営・審査までを任せられます。海外メーカーの日本での技術発信（DevRel）支援も行っています",
       "events": [
-        "賞金100万円規模の大会も",
-        "初心者向けの大会あり",
-        "企業・自治体が主催"
+        "ハッカソンプラットフォーム",
+        "主催・運営支援（Organize）",
+        "DevRel支援",
+        "自治体・大学・企業の大会で採用"
       ],
-      "cta": "Craft Stadium 公式サイトへ"
+      "cta": "Craft Stadium のサービス紹介へ"
     },
     "en": {
-      "badge": "The hackathon platform",
+      "badge": "Hackathons × DevRel",
       "company": "Operated by CoPalette Inc.",
-      "catch": "Where Japan's hackathons gather",
-      "desc": "Craft Stadium is a platform built for hackathons: find an event, apply, form a team and compete — all in one place. The events are hosted by companies and local governments, from a ¥1,000,000-prize tournament to beginner-friendly first hackathons",
+      "catch": "Serious making deserves a serious stage",
+      "desc": "Craft Stadium is a service covering the hackathon platform, hosting & operations support, and DevRel. Participants find events, apply and form teams. Companies, cities and universities can hand over everything — planning, recruiting, running the day, and judging. We also help global makers with DevRel in Japan",
       "events": [
-        "Prizes up to ¥1,000,000",
-        "Beginner-friendly events",
-        "Hosted by companies & cities"
+        "Hackathon platform",
+        "Hosting & operations (Organize)",
+        "DevRel support",
+        "Trusted by cities, universities & companies"
       ],
-      "cta": "Visit the official Craft Stadium site"
+      "cta": "See the Craft Stadium service"
     }
   }
 }
