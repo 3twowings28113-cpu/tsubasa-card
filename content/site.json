@@ -1362,34 +1362,31 @@
     ]
   },
   "expoPromo": {
-    "url": "https://mirai-style.co.jp/expo/",
+    "url": "https://craftstadium.com/hackathon/wild-hackathon-tokyo-2026-0124?ref=Fnj6LcmxjqB90DqZID2tKyxnnmRYyzta",
     "images": [
-      "assets/expo/expo-poster.webp",
-      "assets/expo/expo-wide.webp",
-      "assets/expo/expo1.webp",
-      "assets/expo/expo2.webp"
+      "assets/wild/wild-poster.webp"
     ],
     "ja": {
-      "badge": "2027.1.17（日）TOKYO",
-      "title": "学生団体共創EXPO in TOKYO",
-      "desc": "関西で約800人が集まった学生団体のお祭りが、ついに東京へ。学生団体50団体・学生300人と企業15社が一堂に会する、年に一度の共創イベントです。",
+      "badge": "2027.1.24（日）TOKYO・大手町",
+      "title": "Wild Hackathon Tokyo 2026",
+      "desc": "役に立たないものを、本気で作る。海外で人気のハッカソンが東京に上陸。Craft Stadium主催の、1日限りのものづくりイベントです。",
       "facts": [
-        "2027年1月17日（日）12:00〜18:45",
-        "Tokyo Innovation Base（有楽町）",
-        "参加無料"
+        "2027年1月24日（日）10:00〜19:00",
+        "3×3 Lab Future（東京・大手町）",
+        "賞金総額30万円／参加無料・定員30名"
       ],
-      "cta": "東京EXPOの詳細・申込はこちら"
+      "cta": "参加申し込みはこちら"
     },
     "en": {
-      "badge": "SUN, JAN 17 2027 · TOKYO",
-      "title": "Kyoso EXPO in TOKYO",
-      "desc": "The student-group festival that drew about 800 people in Kansai is coming to Tokyo: 50 student groups, 300 students and 15 companies, all in one place for one day.",
+      "badge": "SAT, JAN 24 2027 · TOKYO",
+      "title": "Wild Hackathon Tokyo 2026",
+      "desc": "Build things no one needs. The cult-favorite hackathon comes to Tokyo — a one-day making event hosted by Craft Stadium.",
       "facts": [
-        "Sun, Jan 17 2027, 12:00–18:45",
-        "Tokyo Innovation Base (Yurakucho)",
-        "Free entry"
+        "Sat, Jan 24 2027, 10:00–19:00",
+        "3×3 Lab Future (Otemachi, Tokyo)",
+        "¥300,000 in prizes / Free entry · 30 seats"
       ],
-      "cta": "Tokyo EXPO details & entry"
+      "cta": "Apply here"
     }
   },
   "stats": {
